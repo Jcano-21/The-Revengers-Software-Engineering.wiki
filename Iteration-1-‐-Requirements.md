@@ -16,6 +16,6 @@
 * UI Sketches | https://www.figma.com/file/tUPL6dXplK61b5G2VRuGgL/Software-Engineering-Project?type=design&node-id=0%3A1&mode=design&t=x4uA1OINP21hcGr7-1
 
 Architecture:
-Django framework Numpy, Pandas, MatPlotlib
+Django framework, Numpy, Pandas, MatPlotlib
 , ReactPy,
 Tensorflow, and keras
