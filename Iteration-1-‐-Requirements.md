@@ -8,7 +8,7 @@
 > ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/144146814/9c9de180-5ccf-439d-b415-6b52456569d7)
 
 * UML Use Case Diagram
-![UseCaseDiagram75 (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/63e054bf-717b-4420-86e2-6844bc725c60)
+![UseCaseDiagram](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/8034eca0-f084-4acc-90af-b5ffb165acd6)
 
 
 
