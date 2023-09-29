@@ -8,10 +8,7 @@
 > ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/144146814/9c9de180-5ccf-439d-b415-6b52456569d7)
 
 UML Use Case Diagram
-![UseCaseDiagram75 drawio](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/e6ee0f6e-cae0-4daf-924d-89e50c4c87d8)
-
-
-
+![UseCaseDiagram75](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/272d9da1-cb42-4238-aad3-44d0836f8b67)
 
 
 * UI Sketches | https://www.figma.com/file/tUPL6dXplK61b5G2VRuGgL/Software-Engineering-Project?type=design&node-id=0%3A1&mode=design&t=x4uA1OINP21hcGr7-1
