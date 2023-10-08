@@ -23,7 +23,8 @@ Attendance on 10/5/2023
 
 
 * UML Use Case Diagram
-![Untitled Diagram (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/50cbf44f-fb27-4b72-a94f-a8a7d4558800)
+![Untitled Diagram (2)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/14b03403-c6a4-435e-9f9a-afc5a02ed831)
+
 
 
 
