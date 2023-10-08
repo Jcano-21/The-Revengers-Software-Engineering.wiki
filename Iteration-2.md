@@ -16,10 +16,10 @@ Attendance on 10/5/2023
 * Measure the data and output the historical data in graphical format
 ### Additional Functions if time permits:
 * Predict where supply will be at certain date in the future via predictive modeling series
-* * Compare our predictive data to the correct historical data
-* * Prompt when supplies approach minimal threshold +10% safety factor
-* * Use data to find troublesome time periods where supplies are at risk at dropping below the thresholds
-* * Determine which month and supplies will provide challenges and incur violations using predictive modeling
+* Compare our predictive data to the correct historical data
+* Prompt when supplies approach minimal threshold +10% safety factor
+* Use data to find troublesome time periods where supplies are at risk at dropping below the thresholds
+* Determine which month and supplies will provide challenges and incur violations using predictive modeling
 
 
 * UML Use Case Diagram
