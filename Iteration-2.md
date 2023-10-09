@@ -49,7 +49,7 @@ Attendance on 10/5/2023
 ![UI Sketch 1](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/45dbb30f-91a3-4887-b31a-2a6119977e83)
 ![UI Sketch 2](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/5e7e36da-9708-4bc5-ab7f-e9bdc9819907)
 
-* Architecture:
+### Architecture:
  1.	Frontend:
 
 * JavaScript Frameworks or Libraries:
