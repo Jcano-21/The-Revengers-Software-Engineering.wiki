@@ -50,7 +50,37 @@ Attendance on 10/5/2023
 ![UI Sketch 2](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/5e7e36da-9708-4bc5-ab7f-e9bdc9819907)
 
 * Architecture:
-> Django framework, Numpy, Pandas, MatPlotlib, ReactPy,Tensorflow, and keras
+ 1.	Frontend:
+
+•	JavaScript Frameworks or Libraries:
+For creating a dynamic and interactive user interface.
+•	HTML/CSS:
+For structuring the frontend and styling the user interface.
+•	Fetch API:
+For making asynchronous requests to the backend to fetch data.
+
+2.	Backend:
+
+•	Django Framework:
+For communications with frontend.
+•	Python:
+The primary programming language for the backend, including interfacing with TensorFlow for neural network operations.
+•	TensorFlow:
+For building and training neural networks.
+•	NumPy, Pandas:
+Libraries for numerical computing and data manipulation in Python, often used in data preprocessing for machine learning.
+
+3.	Database:
+•	MySQL
+For storing and accessing data.
+
+4.	Version Control and Collaboration:
+
+•	Github
+To track changes and collaborate with team.
+
+
+
 
 * Timeline:
 https://github.com/users/Jcano-21/projects/4
