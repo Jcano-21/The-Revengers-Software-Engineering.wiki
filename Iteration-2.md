@@ -89,6 +89,9 @@ Attendance on 10/5/2023
 > IDE used for code development.
 
 
+![Architecture Diagram](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/788871fa-5aa6-4013-8ee7-e0f558d1b52f)
+
+
 **Timeline**:
 https://github.com/users/Jcano-21/projects/4
 ![](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/6bb07d3b-d893-4ef4-b6ca-040913208e53)
