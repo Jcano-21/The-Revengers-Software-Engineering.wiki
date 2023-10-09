@@ -54,4 +54,4 @@ Attendance on 10/5/2023
 
 * Timeline:
 https://github.com/users/Jcano-21/projects/4
-<img width="951" alt="image" src="https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/6bb07d3b-d893-4ef4-b6ca-040913208e53">
+![](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/6bb07d3b-d893-4ef4-b6ca-040913208e53)
