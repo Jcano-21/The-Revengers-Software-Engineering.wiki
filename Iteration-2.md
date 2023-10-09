@@ -6,7 +6,7 @@ Attendance on 10/5/2023
 * Predictive ISS Inventory Application
 
 > ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/144146814/e74db3e1-7f90-4361-8f4c-c093aaef8fd0)
-* Predictive International Space Station Inventory Application utilizes predictive models. The program will transfer data from Excel data sheets from CSV format and enter the information to be processed. The information will be used to generate graphs to compare historical and predictive data.
+* Predictive International Space Station Inventory Application utilizes predictive models. The program will query data from a MySQL database and process the data. The d will data used to make predictions to help aid in ISS resupply and flight planning.
 ## Functions
 * Calculate Percent Difference in Consumption Rates
 * Determine Resupply Quantities to Sustain Supplies
