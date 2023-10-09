@@ -41,7 +41,8 @@ Attendance on 10/5/2023
 
 * Key Use Case Sequence Diagram
 
-![SequenceDiagram](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/1307172b-5d96-42ec-b92b-d85238dee0e0)
+![SequenceDiagram (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/6b2c8da1-769a-40ce-ae91-6edbad4173e9)
+
 
 
 * UI Sketches | https://www.figma.com/file/tUPL6dXplK61b5G2VRuGgL/Software-Engineering-Project?type=design&node-id=0%3A1&mode=design&t=x4uA1OINP21hcGr7-1
