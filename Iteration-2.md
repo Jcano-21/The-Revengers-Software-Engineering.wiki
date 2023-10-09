@@ -69,6 +69,8 @@ Attendance on 10/5/2023
 > For building and training neural networks.
 * NumPy, Pandas:
 > Libraries for numerical computing and data manipulation in Python, often used in data preprocessing for machine learning.
+* MySQL Connector and SQLAlechemy
+> For querying database.
 
 3.	Database:
 * MySQL
