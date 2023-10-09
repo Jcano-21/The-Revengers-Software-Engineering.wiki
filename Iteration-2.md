@@ -30,7 +30,7 @@ Attendance on 10/5/2023
 > Package results in dataframe via pandas and make calculations.
 * Determine Resupply Quantities to Sustain Supplies
 > Query database for data to calculate necessary resupply quantities to sustain supplies.
-> Package results in dataframe via pamndas.
+> Package results in dataframe via pandas.
 * Optimize Resupply Quantities
 > Query database for inventory mass data and use with calculated resupply quantity data to optimize resupply to minimize launch mass.
 > Package results in dataframe via pandas
@@ -52,31 +52,31 @@ Attendance on 10/5/2023
 * Architecture:
  1.	Frontend:
 
-* 	JavaScript Frameworks or Libraries:
-* For creating a dynamic and interactive user interface.
-* 	HTML/CSS:
-* For structuring the frontend and styling the user interface.
-* 	Fetch API:
-* For making asynchronous requests to the backend to fetch data.
+* JavaScript Frameworks or Libraries:
+> For creating a dynamic and interactive user interface.
+* HTML/CSS:
+> For structuring the frontend and styling the user interface.
+* Fetch API:
+> For making asynchronous requests to the backend to fetch data.
 
 2.	Backend:
 
-* 	Django Framework:
+* Django Framework:
 > For communications with frontend.
-* 	Python:
->  The primary programming language for the backend, including interfacing with TensorFlow for neural network operations.
-* 	TensorFlow:
- > For building and training neural networks.
-* 	NumPy, Pandas:
+* Python:
+> The primary programming language for the backend, including interfacing with TensorFlow for neural network operations.
+* TensorFlow:
+> For building and training neural networks.
+* NumPy, Pandas:
 > Libraries for numerical computing and data manipulation in Python, often used in data preprocessing for machine learning.
 
 3.	Database:
-* 	MySQL
+* MySQL
 > For storing and accessing data.
 
 4.	Version Control and Collaboration:
 
-* 	Github
+* Github
 > To track changes and collaborate with team.
 
 
