@@ -19,7 +19,6 @@ Attendance on 10/5/2023
 * Compare our predictive data to the correct historical data
 * Prompt when supplies approach minimal threshold +10% safety factor
 * Use data to find troublesome time periods where supplies are at risk at dropping below the thresholds
-* Determine which month and supplies will provide challenges and incur violations using predictive modeling
 
 
 * UML Use Case Diagram
