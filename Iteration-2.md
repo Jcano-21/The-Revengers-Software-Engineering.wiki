@@ -25,8 +25,19 @@ Attendance on 10/5/2023
 * UML Use Case Diagram
 ![Untitled Diagram (2)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/14b03403-c6a4-435e-9f9a-afc5a02ed831)
 
-
-
+* Key Use Cases:
+* Calculate Percent Difference in Consumption Rates
+> Query each rate category in SQL database and calculate the percent difference between assumed and actual consumption rates.
+> Package results in dataframe via numpy.
+* Determine Resupply Quantities to Sustain Supplies
+> Query database for data to calculate necessary resupply quantities to sustain supplies.
+> Package results in dataframe via numpy.
+* Optimize Resupply Quantities
+> Query database for inventory mass data and use with calculated resupply quantity data to optimize resupply to minimize launch mass.
+* Predict month in next two years that is most likely to incur a violation of minimum supply threshold.
+> Process calculated data to make prediction.
+* Predict which consumable item(s) in the next two years that are most likely to incur a violation of minimum supply.
+> Process calculated data to make prediction.
 
 * UI Sketches | https://www.figma.com/file/tUPL6dXplK61b5G2VRuGgL/Software-Engineering-Project?type=design&node-id=0%3A1&mode=design&t=x4uA1OINP21hcGr7-1
 
