@@ -79,6 +79,13 @@ Attendance on 10/5/2023
 * Github
 > To track changes and collaborate with team.
 
+5.      Development Environment:
+* Microsoft Windows
+> Operating System used in development.
+
+* Microsoft Visual Studio 2020
+> IDE used for code development.
+
 
 **Timeline**:
 https://github.com/users/Jcano-21/projects/4
