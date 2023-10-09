@@ -51,3 +51,6 @@ Attendance on 10/5/2023
 
 * Architecture:
 > Django framework, Numpy, Pandas, MatPlotlib, ReactPy,Tensorflow, and keras
+
+* Timeline:
+https://github.com/users/Jcano-21/projects/4
