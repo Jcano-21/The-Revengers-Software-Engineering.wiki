@@ -27,12 +27,13 @@ Attendance on 10/5/2023
 * Key Use Cases:
 * Calculate Percent Difference in Consumption Rates
 > Query each rate category in SQL database and calculate the percent difference between assumed and actual consumption rates.
-> Package results in dataframe via numpy.
+> Package results in dataframe via pandas and make calculations.
 * Determine Resupply Quantities to Sustain Supplies
 > Query database for data to calculate necessary resupply quantities to sustain supplies.
-> Package results in dataframe via numpy.
+> Package results in dataframe via pamndas.
 * Optimize Resupply Quantities
 > Query database for inventory mass data and use with calculated resupply quantity data to optimize resupply to minimize launch mass.
+> Package results in dataframe via pandas
 * Predict month in next two years that is most likely to incur a violation of minimum supply threshold.
 > Process calculated data to make prediction.
 * Predict which consumable item(s) in the next two years that are most likely to incur a violation of minimum supply.
