@@ -25,6 +25,7 @@ The purpose of the inventory tracking system for the International Space Station
 ### Scope of the system
 It facilitates coordination with supply missions, allowing for seamless replenishment of resources
 ### Objectives and success criteria of the project
+The main objective of this application is to provide accurate and precise predictive analytics from accessible data from the Barrios Technology .csv file. The application would be successful if it follows the given criteria
 ### Definitions, acronyms, & abbreviations
 ### References
 ### Overview
