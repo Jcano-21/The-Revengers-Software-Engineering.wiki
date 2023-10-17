@@ -36,6 +36,8 @@ The system will include queries of an SQL database to collect data to calculate 
 ### Functional Requirements
 ### Non-functional Requirements
 ### Usability
+Our users will be able to calculate the difference between the historical consumable usage rate and actual calculated usage rate. This can be easily done by importing the required files and looking up the data.
+
 ### Reliability
 ### Performance
 ### Supportability
