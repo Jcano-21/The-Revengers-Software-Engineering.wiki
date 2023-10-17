@@ -14,10 +14,10 @@
 * Htoo Myat
 
 ## Table of Contents
-1. Introduction	3
-1. Current System	3
-1. Proposed System	3
-1. Glossary	4
+* Introduction	        3
+* Current System	3
+* Proposed System	3
+* Glossary	        4
 
 ## Introduction
 ### Purpose of the system
