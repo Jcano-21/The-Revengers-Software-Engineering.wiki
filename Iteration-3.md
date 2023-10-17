@@ -21,7 +21,7 @@
 
 ## Introduction
 Purpose of the system, scope of the system, objectives and success criteria of the project, and definitions, acronyms, & abbreviations.
-**References:**
+### References
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
 ## Current System
