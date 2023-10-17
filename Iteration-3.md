@@ -23,6 +23,7 @@
 ### Purpose of the system
 The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
 ### Scope of the system
+It facilitates coordination with supply missions, allowing for seamless replenishment of resources
 ### Objectives and success criteria of the project
 ### Definitions, acronyms, & abbreviations
 ### References
@@ -56,10 +57,7 @@ We loop through the required databases in order to attain our important informat
 
 ### Performance
 In stead of repeating lines of codes, we imported different modules and use suitable methods from the modules to reduce the amount of runtime during the calculations.
-
 ### Supportability
-Our program will be compatible exclusively for the desktops in order to provide better interface and more convenient user interface.
- 
 ### Implementation
 ### Interface
 Our interface is simple and only consists of a few buttons and one graph with relevant data shown on screen.
