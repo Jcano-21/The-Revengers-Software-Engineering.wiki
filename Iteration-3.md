@@ -17,7 +17,7 @@ The objective and success criteria of this application is to provide accurate an
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
 ## Current System
-The current system utilizes Python and SQL queries that pulls data from the .csv file and imports the data into an SQL database that holds quantities of the established categories — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks — and runs Python scripts on the data that finds the consumption rate of each category. 
+The current system utilizes Python and SQL queries that pulls data from the .csv file and imports the data into an SQL database that holds quantities of the established categories — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks— and runs Python scripts on the data that finds the consumption rate of each category. 
 
 # Proposed System
 The system will include queries of an SQL database to collect data to calculate consumption rates, calculate  resupply quantities, and optimize resupply quantities. All data will be packaged into a dataframe and data will be processed using numpy. This data will be processed to be fed to a predictive model and predictions and relevant data will be sent to a user interface.
@@ -46,10 +46,10 @@ We loop through the required databases in order to attain vital information. In 
 Rather than repeating lines of codes, we import different modules and use suitable methods from the modules to reduce runtime during calculations.
 
 ### Supportability
-Our program will be compatible exclusively for the desktops in order to provide better interface and more convenient user interface.
+Our program will be compatible exclusively for desktops in order to provide more convenient user interface.
  
 ### Implementation
-Simply, we implemented html and css inside the front-end for the webpage layout, design and user interaction purposes. WE are implementing Python code in the back-end with methods from other modules for reliable data predictions and calculations.
+Implementation of HTML and CSS code is utilized inside the front-end for the webpage layout, design and user interaction purposes. Implementation of Python code in the back-end — with methods from other modules— allows for reliable data predictions and calculations.
 
 ### Interface
 Our interface is simple and only consists of a few buttons and one graph with relevant data shown on screen.
