@@ -40,7 +40,7 @@ The system is comprised of the back-end Python libraries Pandas, NumPY, SQLAlche
 Our users will be able to calculate the difference between the historical consumable usage rate and actual calculated usage rate. This can be easily done by importing the required files and looking up the data.
 
 ### Reliability
-We loop through the required databases in order to attain vital information. In the next step, we use methods such as .mean() from NumPY to calculate the desired results to display the data as reliably and accurately as possible.
+We loop through the required databases in order to attain vital information. In the following steps, we use methods such as .mean() from NumPY to calculate the desired results to display the data as reliably and accurately as possible.
 
 ### Performance
 Rather than repeating lines of codes, we import different modules and use suitable methods from the modules to reduce runtime during calculations.
@@ -54,11 +54,12 @@ Implementation of HTML and CSS code is utilized inside the front-end for the web
 ### Interface
 Our interface is simple and only consists of a few buttons and one graph with relevant data shown on screen.
 
-
 ### Packaging
 Our software will be deployed a d packaged as a JavaScript based Web application.
+
 ### Legal
  Our project does not deal with sensitive or legal data.
+
 ### System Models
 ### Scenarios
 ### Use Case Model
