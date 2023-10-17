@@ -59,4 +59,34 @@ Data Screen (Missing graph data)
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
 
 ## Glossary
+Table of Contents
+
+Introduction
+1. Purpose of the system
+2. Scope of the system
+3. Objectives and success criteria of the project
+4. Definitions, acronyms, and abbreviations
+5. References
+6. Overview
+
+Current System
+
+Proposed System
+2. Overview
+3. Functional requirements
+4. Non functional requirements
+5. Usability: 
+6. Reliability
+7. Performance
+8. Supportability
+9. Implementation
+10. Interface
+11. Packaging
+12. Legal
+13. System models
+14. Scenarios
+15. Use case model
+16. Object model
+17. Dynamic model
+18. User interface—navigational paths and screen mock-ups
 
