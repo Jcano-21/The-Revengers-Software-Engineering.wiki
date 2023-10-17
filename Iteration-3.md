@@ -1,52 +1,62 @@
-Requirement Analysis Document
-Proposal Barrios Technologies 
-Roberto Lopez
-Jose Cano
-Erik Zuñiga
-Mark Cox
-Htoo Myat
+# Attendance on 10/16/2023
+* Roberto Lopez
+* Jose Cano
+* Erik Zuñiga
+* Mark Cox
+* Htoo Myat
 
+# Requirement Analysis Document
+## Proposal Barrios Technologies 
+* Roberto Lopez
+* Jose Cano
+* Erik Zuñiga
+* Mark Cox
+* Htoo Myat
 
+## Table of Contents
+1. Introduction	3
+1. Current System	3
+1. Proposed System	3
+1. Glossary	4
 
-
-
-
-
-
-
-
-Table of Contents
-Introduction	3
-Current System	3
-Proposed System	3
-Glossary	4
-
-Introduction
+## Introduction
 Purpose of the system
 Scope of the system
 Objectives and success criteria of the project
 Definitions, acronyms, and abbreviations
 References
 Overview
-Current System
-	The current system utilize databases that holds quantities of the established categories and runs scripts on the data that finds the consumption rate of each category.
-Proposed System
-Overview
-Functional requirements
-Non functional requirements
-Usability
-Reliability
-Performance
-Supportability
-Implementation
-Interface
-Packaging
-Legal
-System models
-Scenarios
-Use case model
-Object model
-Dynamic model
-User interface—navigational paths and screen mock-ups
-Glossary
+## Current System
+	The current system utilize databases that holds quantities of the established categories 
+        and runs scripts on the data that finds the consumption rate of each category.
+## Proposed System
+### Overview
+
+### Functional requirements
+### Non functional requirements
+### Usability
+### Reliability
+### Performance
+### Supportability
+### Implementation
+### Interface
+Our interface is simple and only consist of a few buttons and one graph, with relevant data will be shown on screen.
+
+
+### Packaging
+### Legal
+ Our project does not deal with sensitive data.
+### System models
+### Scenarios
+### Use case model
+### Object model
+### Dynamic model
+### User interface—navigational paths and screen mock-ups
+Home Screen
+![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/0d10edf7-d7b5-43dc-a4c5-27fbd9b01a8e)
+
+Data Screen
+![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
+
+## Glossary
 
