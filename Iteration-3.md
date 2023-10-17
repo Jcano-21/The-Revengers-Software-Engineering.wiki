@@ -53,10 +53,10 @@ Our interface is simple and only consists of a few buttons and one graph with re
 ### Object Model
 ### Dynamic Model
 ### User Interface — Navigational Paths and Screen Mock-ups
-Home Screen
+**Home Screen**
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/0d10edf7-d7b5-43dc-a4c5-27fbd9b01a8e)
 
-Data Screen (Missing graph data)
+**Data Screen** _(Missing graph data)_
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
 
 ## Glossary
