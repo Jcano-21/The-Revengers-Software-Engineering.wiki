@@ -64,17 +64,17 @@ Our interface is simple and only consists of a few buttons and one graph with re
 ## Glossary
 Table of Contents
 
-Introduction
-1. Purpose of the system
-2. Scope of the system
-3. Objectives and success criteria of the project
-4. Definitions, acronyms, and abbreviations
-5. References
-6. Overview
+**Introduction**
+* Purpose of the system
+* Scope of the system
+* Objectives and success criteria of the project
+* Definitions, acronyms, and abbreviations
+* References
+* Overview
 
-Current System
+**Current System**
 
-Proposed System
+**Proposed System**
 * Overview
 * Functional requirements
 * Non functional requirements
