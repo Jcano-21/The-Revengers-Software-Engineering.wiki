@@ -41,6 +41,8 @@ The system is comprised of the back end python libraries pandas, numpy, SQLAlche
 Our users will be able to calculate the difference between the historical consumable usage rate and actual calculated usage rate. This can be easily done by importing the required files and looking up the data.
 
 ### Reliability
+We loop through the required databases in order to attain our important information. In the next step, we use methods such as .mean() of numpy to calculate the desired results to display the data as reliable as possible.
+
 ### Performance
 ### Supportability
 ### Implementation
