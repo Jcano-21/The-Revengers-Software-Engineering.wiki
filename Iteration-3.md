@@ -20,35 +20,38 @@
 1. Glossary	4
 
 ## Introduction
-Purpose of the system, scope of the system, objectives and success criteria of the project, and definitions, acronyms, & abbreviations.
+### Purpose of the system
+### Scope of the system
+### Objectives and success criteria of the project
+### Definitions, acronyms, & abbreviations
 ### References
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
 ## Current System
-The current system utilizes Python and SQL queries that pulls data from the .csv file and imports the data into an SQL database that holds quantities of the established categories -- ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks -- and runs Python scripts on the data that finds the consumption rate of each category. 
+The current system utilizes Python and SQL queries that pulls data from the .csv file and imports the data into an SQL database that holds quantities of the established categories — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks — and runs Python scripts on the data that finds the consumption rate of each category. 
 ## Proposed System
 ### Overview
 
-### Functional requirements
-### Non functional requirements
+### Functional Requirements
+### Non-functional Requirements
 ### Usability
 ### Reliability
 ### Performance
 ### Supportability
 ### Implementation
 ### Interface
-Our interface is simple and only consist of a few buttons and one graph, with relevant data will be shown on screen.
+Our interface is simple and only consists of a few buttons and one graph with relevant data shown on screen.
 
 
 ### Packaging
 ### Legal
- Our project does not deal with sensitive data.
-### System models
+ Our project does not deal with sensitive or legal data.
+### System Models
 ### Scenarios
-### Use case model
-### Object model
-### Dynamic model
-### User interface—navigational paths and screen mock-ups
+### Use Case Model
+### Object Model
+### Dynamic Model
+### User Interface — Navigational Paths and Screen Mock-ups
 Home Screen
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/0d10edf7-d7b5-43dc-a4c5-27fbd9b01a8e)
 
