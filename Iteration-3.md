@@ -73,5 +73,29 @@ Our software will be deployed a d packaged as a JavaScript based Web application
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
 
 ## Glossary
+Table of Contents
 
+Introduction
+
+Purpose of the system
+* Scope of the system
+* Objectives and success criteria of the project
+* Definitions, acronyms, and abbreviations
+* References
+* Overview
+Current System
+
+Proposed System
+
+* Overview
+* Functional requirements
+* Non functional requirements
+* Usability:
+* Reliability
+* Performance
+* Supportability
+* Implementation
+* Interface
+* Packaging
+* Legal
 
