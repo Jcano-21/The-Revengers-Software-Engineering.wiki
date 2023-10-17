@@ -56,6 +56,7 @@ Our interface is simple and only consists of a few buttons and one graph with re
 
 
 ### Packaging
+Our software will be deployed a d packaged as a JavaScript based Web application.
 ### Legal
  Our project does not deal with sensitive or legal data.
 ### System Models
