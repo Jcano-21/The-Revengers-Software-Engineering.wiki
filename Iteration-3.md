@@ -75,7 +75,8 @@ Our software will be deployed and packaged as a JavaScript based Web application
 All data used was cleared for public release by Barrios.
 
 ### System Models
-![System](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/15ba851d-82be-48cf-ae40-fc8760d16db3)
+![System](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/be73bac3-cdb2-4ab6-bdf4-07c560154e73)
+
 
 
 ### Scenarios
