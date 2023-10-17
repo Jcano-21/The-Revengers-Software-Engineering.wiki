@@ -72,21 +72,16 @@ Introduction
 Current System
 
 Proposed System
-2. Overview
-3. Functional requirements
-4. Non functional requirements
-5. Usability: 
-6. Reliability
-7. Performance
-8. Supportability
-9. Implementation
-10. Interface
-11. Packaging
-12. Legal
-13. System models
-14. Scenarios
-15. Use case model
-16. Object model
-17. Dynamic model
-18. User interface—navigational paths and screen mock-ups
+* Overview
+* Functional requirements
+* Non functional requirements
+* Usability: 
+* Reliability
+* Performance
+* Supportability
+* Implementation
+* Interface
+* Packaging
+* Legal
+
 
