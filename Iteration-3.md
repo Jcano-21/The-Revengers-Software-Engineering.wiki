@@ -22,6 +22,7 @@ The system facilitates coordination with supply missions, allowing for seamless 
 The objective and success criteria of this application is to provide accurate and precise predictive analytics from accessible data from the Barrios Technology .csv file.
 ### Definitions, acronyms, & abbreviations
 ### References
+n/a
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
 ## Current System
