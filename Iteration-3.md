@@ -44,6 +44,7 @@ Our users will be able to calculate the difference between the historical consum
 We loop through the required databases in order to attain our important information. In the next step, we use methods such as .mean() of numpy to calculate the desired results to display the data as reliable as possible.
 
 ### Performance
+In stead of repeating lines of codes, we imported different modules and use suitable methods from the modules to reduce the amount of runtime during the calculations.
 ### Supportability
 ### Implementation
 ### Interface
