@@ -21,19 +21,17 @@ The system facilitates coordination with supply missions, allowing for seamless 
 ### Objectives and success criteria of the project
 The objective and success criteria of this application is to provide accurate and precise predictive analytics from accessible data from the Barrios Technology .csv file.
 ### Definitions, acronyms, & abbreviations
+As coded in the very first lines of calculate_consumption_percent_difference.py, we will be conventionally importing pandas module as pd and numpy module as np.
 
 ### References
 n/a
-
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
-
 ## Current System
 The current system utilizes Python and SQL queries that pulls data from the .csv file and imports the data into an SQL database that holds quantities of the established categories — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks— and runs Python scripts on the data that finds the consumption rate of each category. 
 
 # Proposed System
 The system will include queries of an SQL database to collect data to calculate consumption rates, calculate  resupply quantities, and optimize resupply quantities. All data will be packaged into a dataframe and data will be processed using numpy. This data will be processed to be fed to a predictive model and predictions and relevant data will be sent to a user interface.
-
 ### Overview
 The system is comprised of the back-end Python libraries Pandas, NumPY, SQLAlchemy, MySQL.Connector, and Tensorflow. SQLAlchemy and MySQL.Connector will be used to interface Python with an SQL database alongside quering the database. Pandas will then package all queried data in dataframes. From there, NumPY will process data and make all necessary calculations thereon. The data will be sent back to pandas to be packaged and fed to the predictive model and processes by TensorFlow. All predictions are then sent to the JavaScript based front end via Django.
 
@@ -68,7 +66,7 @@ Implementation of HTML and CSS code is utilized inside the front-end for the web
 Our interface is simple and only consists of a few buttons and one graph with relevant data shown on screen.
 
 ### Packaging
-Our software will be deployed a d packaged as a JavaScript based Web application.
+Our software will be deployed and packaged as a JavaScript based Web application.
 
 ### Legal
 <Old>
