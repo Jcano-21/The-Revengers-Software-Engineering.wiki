@@ -5,20 +5,6 @@
 * Mark Cox
 * Htoo Myat
 
-# Requirement Analysis Document
-## Proposal Barrios Technologies 
-* Roberto Lopez
-* Jose Cano
-* Erik Zuñiga
-* Mark Cox
-* Htoo Myat
-
-## Table of Contents
-* Introduction	        3
-* Current System	3
-* Proposed System	3
-* Glossary	        4
-
 ## Introduction
 ### Purpose of the system
 The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
@@ -83,29 +69,5 @@ Our interface is simple and only consists of a few buttons and one graph with re
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
 
 ## Glossary
-### Table of Contents
-
-**Introduction**
-* Purpose of the system
-* Scope of the system
-* Objectives and success criteria of the project
-* Definitions, acronyms, and abbreviations
-* References
-* Overview
-
-**Current System**
-
-**Proposed System**
-* Overview
-* Functional requirements
-* Non functional requirements
-* Usability: 
-* Reliability
-* Performance
-* Supportability
-* Implementation
-* Interface
-* Packaging
-* Legal
 
 
