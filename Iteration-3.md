@@ -35,7 +35,7 @@ The current system utilizes Python and SQL queries that pulls data from the .csv
 # Proposed System
 The system will include queries of an SQL database to collect data to calculate consumption rates, calculate  resupply quantities, and optimize resupply quantities. All data will be packaged into a dataframe and data will be processed using numpy. This data will be processed to be fed to a predictive model and predictions and relevant data will be sent to a user interface.
 ### Overview
-The system is comprised of the back end python libraries pandas, numpy, SQLAlchemy, MySQL.Connector, and Tensorflow. SQLAlchemy and MySQL.Connector will be used to interface python with an SQL database and query the database. Pandas will then package all queried data in dataframes. From their numpy will process data and make all necessary calculations
+The system is comprised of the back end python libraries pandas, numpy, SQLAlchemy, MySQL.Connector, and Tensorflow, and Django. SQLAlchemy and MySQL.Connector will be used to interface python with an SQL database and query the database. Pandas will then package all queried data in dataframes. From there numpy will process data and make all necessary calculations, results will then go back to pandas. All pandas data will be sent to the model and processes by TensorFlow. Tensorflow will send the prediction to JavaScript front end via Django.
 
 ### Functional Requirements
 * Calculate Percent Difference in Consumption Rates
