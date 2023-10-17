@@ -69,7 +69,10 @@ Our interface is simple and only consists of a few buttons and one graph with re
 Our software will be deployed a d packaged as a JavaScript based Web application.
 
 ### Legal
+<Old>
  Our project does not deal with sensitive or legal data.
+<New>
+All data used was cleared for public release by Barrios.
 
 ### System Models
 ### Scenarios
