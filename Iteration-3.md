@@ -5,6 +5,16 @@
 * Mark Cox
 * Htoo Myat
 
+# Requirement Analysis Document
+## Proposal Barrios Technologies 
+* Roberto Lopez
+* Jose Cano
+* Erik Zuñiga
+* Mark Cox
+* Htoo Myat
+
+
+
 ## Introduction
 ### Purpose of the system
 The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
@@ -55,7 +65,7 @@ Implementation of HTML and CSS code is utilized inside the front-end for the web
 Our interface is simple and only consists of a few buttons and one graph with relevant data shown on screen.
 
 ### Packaging
-Our software will be deployed and packaged as a JavaScript based Web application.
+Our software will be deployed a d packaged as a JavaScript based Web application.
 
 ### Legal
  Our project does not deal with sensitive or legal data.
