@@ -20,10 +20,7 @@
 1. Glossary	4
 
 ## Introduction
-Purpose of the system
-Scope of the system
-Objectives and success criteria of the project
-Definitions, acronyms, and abbreviations
+Purpose of the system, scope of the system, objectives and success criteria of the project, and definitions, acronyms, & abbreviations.
 References
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
