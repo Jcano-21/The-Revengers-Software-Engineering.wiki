@@ -28,8 +28,7 @@ References
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
 ## Current System
-The current system utilize databases that holds quantities of the established categories 
-and runs scripts on the data that finds the consumption rate of each category.
+The current system utilize python and sql quereys that pulls data from the csvvile and imports the data into a sql databases that holds quantities of the established categories (ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks) and runs python scripts on the data that finds the consumption rate of each category. 
 ## Proposed System
 ### Overview
 
