@@ -13,8 +13,6 @@
 * Mark Cox
 * Htoo Myat
 
-
-
 ## Introduction
 ### Purpose of the system
 The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
