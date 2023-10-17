@@ -37,6 +37,16 @@ The system will include queries of an SQL database to collect data to calculate 
 The system is comprised of the back end python libraries pandas, numpy, SQLAlchemy, MySQL.Connector, and Tensorflow. SQLAlchemy and MySQL.Connector will be used to interface python with an SQL database and query the database. Pandas will then package all queried data in dataframes. From their numpy will process data and make all necessary calculations
 
 ### Functional Requirements
+* Calculate Percent Difference in Consumption Rates
+* Determine Resupply Quantities to Sustain Supplies
+* Optimize Resupply Quantities
+* Predict month in next two years that is most likely to incur a violation of minimum supply threshold.
+* Predict which consumable item(s) in the next two years that  are most likely to incur a violation of minimum supply.
+* Measure the data and output the historical data in graphical format
+* Predict where supply will be at certain date in the future via predictive modeling series
+* Compare our predictive data to the correct historical data
+* Prompt when supplies approach minimal threshold +10% safety factor
+* Use data to find troublesome time periods where supplies are at risk at dropping below the thresholds
 ### Non-functional Requirements
 ### Usability
 Our users will be able to calculate the difference between the historical consumable usage rate and actual calculated usage rate. This can be easily done by importing the required files and looking up the data.
