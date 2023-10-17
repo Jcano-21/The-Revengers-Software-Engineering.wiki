@@ -30,6 +30,7 @@ An application that will assist in measuring, and planning for future space flig
 ## Current System
 The current system utilizes Python and SQL queries that pulls data from the .csv file and imports the data into an SQL database that holds quantities of the established categories — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks — and runs Python scripts on the data that finds the consumption rate of each category. 
 ## Proposed System
+The system will include queries of an SQL database to collect data to calculate consumption rates, calculate  resupply quantities, optimize resupply quantities. All data will be packaged into a dataframe and data will be processed using numpy. This data will be processed to be fed to a predictive model.
 ### Overview
 
 ### Functional Requirements
