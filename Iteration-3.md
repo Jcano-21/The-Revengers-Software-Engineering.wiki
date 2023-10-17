@@ -21,6 +21,8 @@ The system facilitates coordination with supply missions, allowing for seamless 
 ### Objectives and success criteria of the project
 The objective and success criteria of this application is to provide accurate and precise predictive analytics from accessible data from the Barrios Technology .csv file.
 ### Definitions, acronyms, & abbreviations
+As coded in the very first lines of calculate_consumption_percent_difference.py, we will be conventionally importing pandas module as pd and numpy module as np.
+
 ### References
 n/a
 ### Overview
