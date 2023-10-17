@@ -62,7 +62,7 @@ Our interface is simple and only consists of a few buttons and one graph with re
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
 
 ## Glossary
-Table of Contents
+### Table of Contents
 
 **Introduction**
 * Purpose of the system
