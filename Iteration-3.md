@@ -49,6 +49,8 @@ In stead of repeating lines of codes, we imported different modules and use suit
 Our program will be compatible exclusively for the desktops in order to provide better interface and more convenient user interface.
  
 ### Implementation
+Simply, we implemented html and css inside the front-end for the webpage layout, design and user interaction purposes. WE are implementing Python code in the back-end with methods from other modules for reliable data predictions and calculations.
+
 ### Interface
 Our interface is simple and only consists of a few buttons and one graph with relevant data shown on screen.
 
