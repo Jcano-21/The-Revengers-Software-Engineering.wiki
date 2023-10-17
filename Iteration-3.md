@@ -77,6 +77,7 @@ All data used was cleared for public release by Barrios.
 ### System Models
 ### Scenarios
 ### Use Case Model
+![Untitled Diagram (2)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/14b03403-c6a4-435e-9f9a-afc5a02ed831)
 ### Object Model
 ### Dynamic Model
 ### User Interface — Navigational Paths and Screen Mock-ups
