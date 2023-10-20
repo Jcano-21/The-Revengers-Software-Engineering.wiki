@@ -98,27 +98,6 @@ All data used was cleared for public release by Barrios.
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
 
 ## Glossary
-### Table of Contents
-
-### Introduction
-* Purpose of the system
-* Scope of the system
-* Objectives and success criteria of the project
-* Definitions, acronyms, and abbreviations
-* References
-* Overview
-### Current System
-
-### Proposed System
-* Overview
-* Functional requirements
-* Non functional requirements
-* Usability:
-* Reliability
-* Performance
-* Supportability
-* Implementation
-* Interface
-* Packaging
-* Legal
+When mentioning caterogires we refer to the basic 7 that barrios wanted us to focus on:
+**- ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks
 
