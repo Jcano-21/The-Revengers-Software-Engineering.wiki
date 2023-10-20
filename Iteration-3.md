@@ -99,5 +99,5 @@ All data used was cleared for public release by Barrios.
 
 ## Glossary
 When mentioning caterogires we refer to the basic 7 that barrios wanted us to focus on:
-**- ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks
+#-ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks
 
