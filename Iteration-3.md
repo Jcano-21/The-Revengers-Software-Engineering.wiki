@@ -79,8 +79,9 @@ All data used was cleared for public release by Barrios.
 
 
 
-### Scenarios
-![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/123048165/4fa04e93-444c-443d-b347-fa47c084bf27)
+### Scenarios, for inporting a file
+![Sequnces drawio](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/7c7402a5-c464-43e1-b4ef-ff0212e39596)
+
 
 ### Use Case Model
 ![UML Use Case Diagram](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/c79f7b63-630a-4a37-af23-7276972f0d7d)
