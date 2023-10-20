@@ -80,7 +80,8 @@ All data used was cleared for public release by Barrios.
 
 
 ### Scenarios
-![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/123048165/1e0a7939-b413-40f8-b38b-603604ba77f0)
+![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/123048165/4fa04e93-444c-443d-b347-fa47c084bf27)
+
 ### Use Case Model
 ![Untitled Diagram (2)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/14b03403-c6a4-435e-9f9a-afc5a02ed831)
 ### Object Model
