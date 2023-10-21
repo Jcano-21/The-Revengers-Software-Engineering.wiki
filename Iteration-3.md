@@ -90,6 +90,9 @@ All data used was cleared for public release by Barrios.
 **Home Screen**
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/0d10edf7-d7b5-43dc-a4c5-27fbd9b01a8e)
 
+**Intermediate Screen*
+<img width="896" alt="Intermediate" src="https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/f0c02b2f-55ab-4d54-b330-d2aa6f77032b">
+
 **Data Screen** _(Missing graph data)_
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
 
