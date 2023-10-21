@@ -86,7 +86,7 @@ All data used was cleared for public release by Barrios.
 ### Use Case Model
 ![UML Use Case Diagram](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/c79f7b63-630a-4a37-af23-7276972f0d7d)
 ### Object Model
-![Class_Diagram drawio](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/881fdbd1-d7d4-4bf4-894b-dfdc08a49f7c)
+![Class_Diagram drawio (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/ca0fb218-db8d-419a-8ee6-e4d9af645812)
 ### Dynamic Model
 ![SequenceDiagram (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/6b2c8da1-769a-40ce-ae91-6edbad4173e9)
 
