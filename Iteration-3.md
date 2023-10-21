@@ -104,14 +104,14 @@ ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks
 We have import the Barrois sample data from the CSV into. The data is then filtered and the user then can select a time frame to view formatted data that shows show quantites of categories, depletion rate, and supply rate.
 
 [SQL Database]
-[https://github.com/Jcano-21/The-Revengers-Software-Engineering/blob/main/Barrios.rar](Database)
-## We have gathered the csv data into an SQL database that holds the quantaties of the categories.
+[Database](https://github.com/Jcano-21/The-Revengers-Software-Engineering/blob/main/Barrios.rar)
+### We have gathered the csv data into an SQL database that holds the quantaties of the categories.
 
 [Machine Learning Prediction Model]
 [Prediction Modeling](https://github.com/Jcano-21/The-Revengers-Software-Engineering/blob/main/consumables.py)
-## We will be using a neuro network that takes the data we import and feeds it through the a prediction model and essestially makes an accurage regression line that predicts data over a time interval. With it we can make predictions about resuply rates and items that can be in critical condition.
+### We will be using a neuro network that takes the data we import and feeds it through the a prediction model and essestially makes an accurage regression line that predicts data over a time interval. With it we can make predictions about resuply rates and items that can be in critical condition.
 
 [Data Visualization]
 [Visualization](https://github.com/Jcano-21/The-Revengers-Software-Engineering/blob/main/info.css)
-## For our data visualization methods we will be using Django that shows all of are data in graph form. Showing quantites, spikes/dips, thresholds, and danger levels. 
+### For our data visualization methods we will be using Django that shows all of are data in graph form. Showing quantites, spikes/dips, thresholds, and danger levels. 
 
