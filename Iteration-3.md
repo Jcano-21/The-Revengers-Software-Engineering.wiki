@@ -100,7 +100,7 @@ All data used was cleared for public release by Barrios.
 When mentioning caterogires we refer to the basic 7 that barrios wanted us to focus on:
 ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks
 
-##First Implementation
+# First Implementation
 We have import the Barrois sample data from the CSV into. The data is then filtered and the user then can select a time frame to view formatted data that shows show quantites of categories, depletion rate, and supply rate.
 
 [SQL Database]
