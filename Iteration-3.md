@@ -88,7 +88,7 @@ All data used was cleared for public release by Barrios.
 ### Object Model
 ![Class_Diagram drawio (2)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/dfbb33f5-8284-45f9-b53f-f624325e7d3e)
 ### Dynamic Model
-![Class_Diagram drawio (2)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/5cd7c691-401f-4259-bfc5-a93936490e89)
+![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/123048165/39467f77-32d2-4db5-ab5a-b9d708a55fef)
 ### User Interface — Navigational Paths and Screen Mock-ups
 **Home Screen**
 ![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/0d10edf7-d7b5-43dc-a4c5-27fbd9b01a8e)
