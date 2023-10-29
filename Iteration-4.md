@@ -1,9 +1,9 @@
 [To do:](https://github.com/edogdu/software-engineering-course/wiki/Iteration-4:-Design#to-do)
-Complete Software Design Ddocument (SDD) (below) and submit a PDF copy to Blackboard,
-Continue implementation,
-Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution. These will be graded according to individual team members' activity and participation.
-Update wiki pages for requirement and design changes during development.
-Make sure that your design and implementation are synced.
+1. Complete Software Design Ddocument (SDD) (below) and submit a PDF copy to Blackboard,
+2. Continue implementation,
+* Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution. These will be graded according to individual team members' activity and participation.
+* Update wiki pages for requirement and design changes during development.
+* Make sure that your design and implementation are synced.
 [System Design Document (SDD)](https://github.com/edogdu/software-engineering-course/wiki/Iteration-4:-Design#system-design-document-sdd)
 Introduction
 Purpose of the system
