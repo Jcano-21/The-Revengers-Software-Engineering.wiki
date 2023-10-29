@@ -7,14 +7,23 @@
 ## [System Design Document (SDD)](https://github.com/edogdu/software-engineering-course/wiki/Iteration-4:-Design#system-design-document-sdd)
 1. Introduction
 * Purpose of the system
+The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
+
 * Design goals
 * Definitions, acronyms, and abbreviations
+As coded in the very first lines of calculate_consumption_percent_difference.py, we will be conventionally importing pandas module as pd and numpy module as np.
+
 * References
+n/a
 * Overview
+An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns.
+
 2. Current software architecture
 * Explain the existing system (if you do not have, skip).
+
 3. Proposed software architecture
 * Overview
+The system is comprised of the back-end Python libraries Pandas, NumPY, SQLAlchemy, MySQL.Connector, Tensorflow, and Django. SQLAlchemy and MySQL.Connector will be used to interface Python with an SQL database alongside quering the database. Pandas will then package all queried data in dataframes. From there, NumPY will process data and make all necessary calculations thereon. The data will be sent back to pandas to be packaged and fed to the predictive model and processes by TensorFlow. All predictions are then sent to the JavaScript based front end via Django for user interpretation.
 * Subsystem decomposition
 A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
 * Hardware/software mapping
