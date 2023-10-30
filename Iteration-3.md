@@ -92,14 +92,7 @@ All data used was cleared for public release by Barrios.
 ### Dynamic Model, for requesting data vizualiation after inputing thresholds
 ![SequenceDiagram (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/6b2c8da1-769a-40ce-ae91-6edbad4173e9)
 ### User Interface — Navigational Paths and Screen Mock-ups
-**Home Screen**
-![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/0d10edf7-d7b5-43dc-a4c5-27fbd9b01a8e)
-
-**Intermediate Screen*
-<img width="896" alt="Intermediate" src="https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/f0c02b2f-55ab-4d54-b330-d2aa6f77032b">
-
-**Data Screen** _(Missing graph data)_
-![image](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/107773377/a7c74c69-384f-4f6a-a2f7-2333fc655769)
+![Screens drawio](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/11c7a0d4-5cbf-48c4-97f9-65d00b836998)
 
 ## Glossary
 When mentioning caterogires we refer to the basic 7 that barrios wanted us to focus on:
