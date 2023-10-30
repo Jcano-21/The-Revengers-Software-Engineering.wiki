@@ -94,6 +94,9 @@ All data used was cleared for public release by Barrios.
 ### User Interface — Navigational Paths and Screen Mock-ups
 ![Screens drawio](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/11c7a0d4-5cbf-48c4-97f9-65d00b836998)
 
+**Intermediate Screen* zoomed in for clarity
+<img width="896" alt="Intermediate" src="https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/f0c02b2f-55ab-4d54-b330-d2aa6f77032b">
+
 ## Glossary
 When mentioning caterogires we refer to the basic 7 that barrios wanted us to focus on:
 ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks
