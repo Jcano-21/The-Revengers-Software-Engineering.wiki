@@ -28,7 +28,7 @@ n/a
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
 ## Current System
-The current system utilizes Python and SQL queries that pulls data from the .csv file and imports the data into an SQL database that holds quantities of the established categories — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks— and runs Python scripts on the data that finds the consumption rate of each category. 
+Under the current system the quantites are manually being tracked of certain items such as — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks— in a csv file. Additionally it tracks other characteristics such as dates, ownership, and location.
 
 # Proposed System
 The system will include queries of an SQL database to collect data to calculate consumption rates, calculate  resupply quantities, and optimize resupply quantities. All data will be packaged into a dataframe and data will be processed using numpy. This data will be processed to be fed to a predictive model and predictions and relevant data will be sent to a user interface.
@@ -36,6 +36,8 @@ The system will include queries of an SQL database to collect data to calculate 
 The system is comprised of the back-end Python libraries Pandas, NumPY, SQLAlchemy, MySQL.Connector, Tensorflow, and Django. SQLAlchemy and MySQL.Connector will be used to interface Python with an SQL database alongside quering the database. Pandas will then package all queried data in dataframes. From there, NumPY will process data and make all necessary calculations thereon. The data will be sent back to pandas to be packaged and fed to the predictive model and processes by TensorFlow. All predictions are then sent to the JavaScript based front end via Django for user interpretation.
 
 ### Functional Requirements
+* Upload data from CSV into SQL database
+* Filter data before it reaches SQL database with queries
 * Calculate Percent Difference in Consumption Rates
 * Determine Resupply Quantities to Sustain Supplies
 * Optimize Resupply Quantities
@@ -44,8 +46,11 @@ The system is comprised of the back-end Python libraries Pandas, NumPY, SQLAlche
 * Measure the data and output the historical data in graphical format
 * Predict where supply will be at certain date in the future via predictive modeling series
 * Compare our predictive data to the correct historical data
+* Output data visualization 
 * Prompt when supplies approach minimal threshold +10% safety factor
 * Use data to find troublesome time periods where supplies are at risk at dropping below the thresholds
+* Save data and thresholds
+* Adjust thresholds
 ### Non-functional Requirements
 ### Usability
 Our users will be able to calculate the difference between the historical consumable usage rate and actual calculated usage rate. This can be easily done by importing the required files and looking up the data.
@@ -54,7 +59,7 @@ Our users will be able to calculate the difference between the historical consum
 We loop through the required databases in order to attain vital information. In the following steps, we use methods such as .mean() from NumPY to calculate the desired results to display the data as reliably and accurately as possible.
 
 ### Performance
-Rather than repeating lines of codes, we import different modules and use suitable methods from the modules to reduce runtime during calculations.
+We import different modules and use suitable methods from the modules to reduce runtime during calculations.
 
 ### Supportability
 Our program will be compatible exclusively for desktops in order to provide more convenient user interface.
@@ -84,7 +89,7 @@ All data used was cleared for public release by Barrios.
 ![UML Use Case Diagram](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/c79f7b63-630a-4a37-af23-7276972f0d7d)
 ### Object Model
 ![Class_Diagram drawio (2)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/dfbb33f5-8284-45f9-b53f-f624325e7d3e)
-### Dynamic Model
+### Dynamic Model, for requesting data vizualiation after inputing thresholds
 ![SequenceDiagram (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/6b2c8da1-769a-40ce-ae91-6edbad4173e9)
 ### User Interface — Navigational Paths and Screen Mock-ups
 **Home Screen**
