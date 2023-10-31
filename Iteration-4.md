@@ -10,7 +10,13 @@
 > The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
 
 * Design goals
-> The main design goals of the software is to not only show quantitative data of the ISS, but to be able to accuratelly predict data when given certian constraints. 
+> The main design goals of the software is: 
+* Calculate Percent Difference in Consumption Rates
+* Determine Resupply Quantities to Sustain Supplies
+* Optimize Resupply Quantities
+* Predict month in next two years that is most likely to incur a violation of minimum supply threshold.
+* Predict which consumable item(s) in the next two years that  are most likely to incur a violation of minimum supply.
+* Measure the data and output the historical data in graphical format
 * Definitions, acronyms, and abbreviations
 > As coded in the very first lines of calculate_consumption_percent_difference.py, we will be conventionally importing pandas module as pd and numpy module as np.
 
