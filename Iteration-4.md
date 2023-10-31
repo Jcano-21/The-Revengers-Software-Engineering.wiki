@@ -42,7 +42,7 @@ Access matrix, which users access which parts of the software.
 * Global software control
 > Since the data is being held on mySQL there is no synchorization issues as the database will be updated as Barrios sees fits. Barrios will be the only company to adjust the database and software.
 * Boundary conditions
-The software will only be used by Barrios and they can easily add users that can start the software with access controls and will also have the power to shutdown the system if there is a breach with a command. Errors will be prompted on the screen. If for instance they import the wrong file type or input the wrong value/characters in thresholds.
+> The software will only be used by Barrios and they can easily add users that can start the software with access controls and will also have the power to shutdown the system if there is a breach with a command. Errors will be prompted on the screen. If for instance they import the wrong file type or input the wrong value/characters in thresholds.
 4. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 * Glossary
