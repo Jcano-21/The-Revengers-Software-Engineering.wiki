@@ -27,11 +27,13 @@ n/a
 * Subsystem decomposition
 [UML Package Diagram]
 ![Packages](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/8eaff208-0e7d-4a60-9484-7f336456b28c)
-
+![Deployment](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/fbe4df1b-0460-494c-bb52-506e6866649a)
 
 
 * Hardware/software mapping
-A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
+[UML Deployment Diagram]
+
+
 * Persistent data management
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
 * Access control and security
