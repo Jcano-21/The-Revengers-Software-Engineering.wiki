@@ -27,8 +27,6 @@ n/a
 * Subsystem decomposition
 [UML Package Diagram]
 ![Packages](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/8eaff208-0e7d-4a60-9484-7f336456b28c)
-![Deployment](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/fbe4df1b-0460-494c-bb52-506e6866649a)
-
 
 * Hardware/software mapping
 [UML Deployment Diagram]
