@@ -36,6 +36,8 @@ n/a
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
 * Access control and security
 Access matrix, which users access which parts of the software.
+![AC_Matrix drawio](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/85a81e3c-a421-4145-a331-c5731ef933db)
+
 * Global software control
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 * Boundary conditions
