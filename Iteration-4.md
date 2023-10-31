@@ -10,7 +10,7 @@
 > The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
 
 * Design goals
-> The main design goals of the software is: 
+> The main design goals of the software are to: 
 * Calculate Percent Difference in Consumption Rates
 * Determine Resupply Quantities to Sustain Supplies
 * Optimize Resupply Quantities
