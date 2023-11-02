@@ -34,7 +34,10 @@ n/a
 ![Deployment](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/fbe4df1b-0460-494c-bb52-506e6866649a)
 
 * Persistent data management
-A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
+[Entity-Relationship Diagram]
+![EntityRelationship](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/51ba8a44-a336-49e1-81bd-32f3e8a1f179)
+
+
 * Access control and security
 Access matrix, which users access which parts of the software.
 ![AC_Matrix drawio (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/ccc76319-fe2d-40b1-abf1-406d82b186df)
