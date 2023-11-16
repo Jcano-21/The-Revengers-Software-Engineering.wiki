@@ -51,6 +51,8 @@ Access matrix, which users access which parts of the software.
 
 4. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
+<Inventory Data>
+![InventoryData](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/e8f144f8-9948-418d-af95-05af7dcfef6c)
 
 5. Implementation
 * Glossary
