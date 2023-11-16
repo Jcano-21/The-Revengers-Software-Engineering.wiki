@@ -20,14 +20,14 @@ n/a
  An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns.
 
 2. Current software architecture
- The current software arcituecture only utilizes an SQL database to hold the data. For the front end we will use ploty and Django to visualize the data.
+ The current software arcituecture only utilizes an SQL database to hold the data. For the front end we will use ploty and Flask to visualize the data.
 
 3. Proposed software architecture
 * Overview
- The system is comprised of the back-end Python libraries Pandas, NumPY, SQLAlchemy, MySQL.Connector, Tensorflow, and Django. SQLAlchemy and MySQL.Connector will be used to interface Python with an SQL database alongside quering the database. Pandas will then package all queried data in dataframes. From there, NumPY will process data and make all necessary calculations thereon. The data will be sent back to pandas to be packaged and fed to the predictive model and processes by TensorFlow. All predictions are then sent to the JavaScript based front end via Django for user interpretation.
+ The system is comprised of the back-end Python libraries Pandas, NumPY, SQLAlchemy, MySQL.Connector, Tensorflow, and Flask . SQLAlchemy and MySQL.Connector will be used to interface Python with an SQL database alongside quering the database. Pandas will then package all queried data in dataframes. From there, NumPY will process data and make all necessary calculations thereon. The data will be sent back to pandas to be packaged and fed to the predictive model and processes by TensorFlow. All predictions are then sent to the JavaScript based front end via Flask for user interpretation.
 * Subsystem decomposition
 [UML Package Diagram]
-![Packages](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/af992c9b-4899-49c5-9a27-fc303b01c226)
+![SubsystemDecomposition](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/4087b0bc-e852-4728-a1eb-55f2eda189da)
 
 * Hardware/software mapping
 [UML Deployment Diagram]
