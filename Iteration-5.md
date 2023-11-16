@@ -63,7 +63,11 @@ UML Class Diagram for each subsystem in 3.ii
 
 5. Implementation
 * Project Folder Structure
-> The main project folder contains all Python files. .idea, .vs, .vscode, and _pycache_ are used by Visual Code IDE and Python for project management. The static folder contains css, js, images, and other static files accessed by Flask. The templates folder contains all HTML files accessed by flask. The venv folder contains the virtual environment files used by Flask to run in a virtual environment.
+> The main project folder contains all Python files. .idea, .vs, .vscode, and _pycache_ are used by Visual Code IDE and Python for project management. The venv folder contains the virtual environment files used by Flask to run in a virtual environment. 
+> > Main responsible developers: Joses Cano, Mark Cox, and Htoo Myat. 
+
+> The static folder contains css, js, images, and other static files accessed by Flask. The templates folder contains all HTML files accessed by flask.  
+> > Main responsible developers: Roberto Lopez and Erik Zuniga.
 
 * User view of current system. Find Range of Dates.
 ![FindRangeOfDates](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/a126b863-0603-4aa6-9b83-f547729debba)
