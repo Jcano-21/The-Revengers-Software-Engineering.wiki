@@ -52,12 +52,14 @@ Access matrix, which users access which parts of the software.
 4. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 
-*Presentation Layer
+* Presentation Layer
 ![PresentationLayer (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/c84a7b9e-a3da-4967-9302-446732805f4e)
 
 * Inventory Data
 ![InventoryData](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/e109148d-dd0b-4df7-ac05-75349ce6f90d)
 
+* Predictive Modal
+![Predictions](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/a0129e08-808c-40f5-ac66-b2f237e2404f)
 
 5. Implementation
 * Glossary
