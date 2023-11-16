@@ -33,7 +33,7 @@ n/a
 [UML Deployment Diagram]
 ![Deployment](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/a837c790-808b-4f00-9381-bb6be87a1e2b)
 
-* Persistent data management
+* Persistent data management MySQL Server
 [Entity-Relationship Diagram]
 ![EntityRelationship (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/55d22427-6100-4d46-94bc-edf9e84d9d8d)
 
@@ -53,13 +53,13 @@ Access matrix, which users access which parts of the software.
 UML Class Diagram for each subsystem in 3.ii
 
 * Presentation Layer
-![PresentationLayer (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/c84a7b9e-a3da-4967-9302-446732805f4e)
+> ![PresentationLayer (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/c84a7b9e-a3da-4967-9302-446732805f4e)
 
 * Inventory Data
-![InventoryData (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/1bd87447-7396-42d5-b4af-592f85d60453)
+> ![InventoryData (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/1bd87447-7396-42d5-b4af-592f85d60453)
 
 *  Predictive Modal
-![Predictions (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/ca92fb32-62f3-4fb9-a8aa-5570a565ebcf)
+> ![Predictions (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/ca92fb32-62f3-4fb9-a8aa-5570a565ebcf)
 
 5. Implementation
 * Project Folder Structure
