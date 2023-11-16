@@ -65,6 +65,12 @@ UML Class Diagram for each subsystem in 3.ii
 * Project Folder Structure
 > The main project folder contains all Python files. .idea, .vs, .vscode, and _pycache_ are used by Visual Code IDE and Python for project management. The static folder contains css, js, images, and other static files accessed by Flask. The templates folder contains all HTML files accessed by flask. The venv folder contains the virtual environment files used by Flask to run in a virtual environment.
 
+* User view of current system. Find Range of Dates.
+![FindRangeOfDates](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/a126b863-0603-4aa6-9b83-f547729debba)
+
+* Dev view of current system. Calculate consumptions and resupply awaiting presentation layer implementation.
+![resupply](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/643261d9-4465-432a-8bc8-caee91b8cd59)
+
 * Glossary
 ### Appendix. Project Plan
 
