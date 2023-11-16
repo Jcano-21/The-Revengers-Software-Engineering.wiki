@@ -59,7 +59,7 @@ UML Class Diagram for each subsystem in 3.ii
 ![InventoryData](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/e109148d-dd0b-4df7-ac05-75349ce6f90d)
 
 * Predictive Modal
-![Predictions](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/a0129e08-808c-40f5-ac66-b2f237e2404f)
+![Predictions (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/ca92fb32-62f3-4fb9-a8aa-5570a565ebcf)
 
 5. Implementation
 * Glossary
