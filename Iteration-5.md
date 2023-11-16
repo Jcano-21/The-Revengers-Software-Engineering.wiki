@@ -35,7 +35,7 @@ n/a
 
 * Persistent data management
 [Entity-Relationship Diagram]
-![EntityRelationship](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/7d91b6cb-8de6-465c-be50-5598e12f0c89)
+![EntityRelationship (1)](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/55d22427-6100-4d46-94bc-edf9e84d9d8d)
 
 
 
