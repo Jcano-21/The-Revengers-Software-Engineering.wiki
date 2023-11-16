@@ -31,7 +31,7 @@ n/a
 
 * Hardware/software mapping
 [UML Deployment Diagram]
-![Deployment](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/fbe4df1b-0460-494c-bb52-506e6866649a)
+![Deployment](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/a837c790-808b-4f00-9381-bb6be87a1e2b)
 
 * Persistent data management
 [Entity-Relationship Diagram]
