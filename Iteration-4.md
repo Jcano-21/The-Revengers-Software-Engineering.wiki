@@ -31,12 +31,11 @@ n/a
 
 * Hardware/software mapping
 [UML Deployment Diagram]
-![Deployment](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/fbe4df1b-0460-494c-bb52-506e6866649a)
+![Hard](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/81353853-85b9-4d2c-a5da-61bb1a2987a5)
 
 * Persistent data management
 [Entity-Relationship Diagram]
-![EntityRelationship](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/131983721/7d91b6cb-8de6-465c-be50-5598e12f0c89)
-
+![Relationship](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/63cf833b-fedf-4bf2-986e-ff104841da93)
 
 
 * Access control and security
@@ -49,6 +48,9 @@ Access matrix, which users access which parts of the software.
  The software will only be used by Barrios and they can easily add users that can start the software with access controls and will also have the power to shutdown the system if there is a breach with a command. Errors will be prompted on the screen. If for instance they import the wrong file type or input the wrong value/characters in thresholds.
 4. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
+![Sub](https://github.com/Jcano-21/The-Revengers-Software-Engineering/assets/143526741/f55b9ec5-003f-46bb-b757-cfbeae2a0d37)
+
+
 * Glossary
 ### Appendix. Project Plan
 
