@@ -15,7 +15,7 @@
 
 ## Introduction
 ### Purpose of the system
-The purpose of the inventory tracking system for the International Space Station (ISS) is to provide meticulous and static data management of all essential supplies and equipment onboard.
+Predictive International Space Station Inventory Application utilizes predictive models. The program will query data from a MySQL database and process the data. The data will be used to make predictions to help aid in ISS resupply and flight planning.
 ### Scope of the system
 The system facilitates coordination with supply missions, allowing for seamless replenishment of resources.
 ### Objectives and success criteria of the project
@@ -28,7 +28,7 @@ n/a
 ### Overview
 An application that will assist in measuring, and planning for future space flights to the International Space Station with inventory related concerns. 
 ## Current System
-Under the current system the quantites are manually being tracked of certain items such as — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks— in a csv file. Additionally it tracks other characteristics such as dates, ownership, and location.
+Under the current system the quantities are manually tracked of certain items such as — ACY Inserts, Filter Inserts, Food, Food-RS, Food-US, KTO, Pretreat Tanks— in a csv file. Additionally it tracks other characteristics such as dates, ownership, and location. The system can now calculate consumption rates over a time interval for a certain item and can predict all inventory over the given CSV file. The consummation rates can also show resupply rates and percent differences from thresholds. 
 
 # Proposed System
 The system will include queries of an SQL database to collect data to calculate consumption rates, calculate  resupply quantities, and optimize resupply quantities. All data will be packaged into a dataframe and data will be processed using numpy. This data will be processed to be fed to a predictive model and predictions and relevant data will be sent to a user interface.
